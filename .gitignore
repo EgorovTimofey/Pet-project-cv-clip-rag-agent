@@ -1,0 +1,7 @@
+data/raw/
+data/artifacts/
+data/*.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

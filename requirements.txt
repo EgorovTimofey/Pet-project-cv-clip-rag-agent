@@ -1,0 +1,12 @@
+pandas
+numpy
+Pillow
+tqdm
+scikit-learn
+torch
+torchvision
+git+https://github.com/openai/CLIP.git
+langchain
+langchain-openai
+langchain-core
+streamlit
